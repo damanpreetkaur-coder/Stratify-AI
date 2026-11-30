@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local database and user data
+stratify.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment files
+.env
+
+# Editor files
+.vscode/
+
